@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Dla sponsorów - Bestiaklasa</title><meta name="description" content="Wesprzyj turniej Bestiaklasa. Logo na stronie i na mapie wsparcia, obecność w materiałach wideo.">
+<link rel="canonical" href="https://bestiaklasa.pl/sponsorzy/">
+<meta property="og:title" content="Dla sponsorów - Bestiaklasa"><meta property="og:description" content="Wesprzyj turniej Bestiaklasa. Logo na stronie i na mapie wsparcia, obecność w materiałach wideo."><meta property="og:image" content="img/og.jpg"><meta property="og:locale" content="pl_PL">
+<link rel="icon" href="favicon-48.png" sizes="48x48"><link rel="icon" href="favicon-96.png" sizes="96x96"><link rel="icon" href="favicon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F9E308">
+<link rel="preload" href="fonts/saira-rdzen.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/inter-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--zolty:#F9E308;--czarny:#0E0E0E;--tekst:#16181B;--szary:#F2F3F5;--linia:#DADDE2;--opis:#4A4F57;--w:min(92vw,max(67.5rem,78vw),99rem)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+@media(min-width:1024px){html{font-size:90%}}
+body{margin:0;font:400 1rem/1.6 "Inter",system-ui,sans-serif;color:var(--tekst);background:#fff;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Saira",system-ui,sans-serif;line-height:1.08;margin:0 0 1rem;letter-spacing:-.01em}
+h1{font-weight:800;font-size:clamp(2.2rem,5.6vw,4.6rem)}
+h2{font-weight:800;font-size:clamp(1.8rem,3.4vw,3rem)}
+h3{font-weight:700;font-size:1.35rem}
+p{margin:0 0 1rem}
+.w{width:var(--w);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--zolty);color:#000;font:700 1.05rem/1 "Saira",sans-serif;padding:1.05rem 1.6rem;border-radius:.25rem;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#000;color:var(--zolty)}
+.btn.cz{background:#000;color:var(--zolty)}.btn.cz:hover{background:var(--zolty);color:#000}
+/* cień z logo: płaska elipsa pod nagłówkiem */
+.cien{display:block;width:5.5rem;height:.6rem;border-radius:50%;background:#000;margin:-.2rem 0 1.6rem}
+.ciem .cien,.zolta .cien{background:var(--zolty)}.zolta .cien{background:#000}
+/* nagłówek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia)}
+.top .w{display:flex;align-items:center;gap:1.5rem;height:4.4rem}
+.marka{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:800 1.45rem/1 "Saira",sans-serif;margin-right:auto}
+.marka img{width:2.8rem;height:2.8rem}
+.menu{display:flex;gap:1.6rem}
+.menu a{text-decoration:none;font:600 1.02rem/1 "Saira",sans-serif;padding:.5rem 0;border-bottom:3px solid transparent}
+.menu a:hover{border-color:#000}.menu a[aria-current]{border-color:var(--zolty)}
+.top .btn{padding:.8rem 1.2rem}
+.burg{display:none;background:none;border:0;width:2.8rem;height:2.8rem;cursor:pointer;padding:0}
+.burg span,.burg span:before,.burg span:after{display:block;width:1.6rem;height:2px;background:#000;margin:auto;position:relative;content:""}
+.burg span:before{position:absolute;top:-.5rem}.burg span:after{position:absolute;top:.5rem}
+#mob{display:none}
+@media(max-width:1079px){.menu,.top .btn{display:none}.burg{display:block}
+#mob.on{display:block;position:fixed;inset:4.4rem 0 0 0;background:rgba(0,0,0,.45);z-index:49}
+#mob nav{background:#fff;padding:1rem 4vw 2rem;display:flex;flex-direction:column}
+#mob nav a{font:700 1.3rem/1 "Saira",sans-serif;text-decoration:none;padding:1rem 0;border-bottom:1px solid var(--linia)}
+#mob nav a[aria-current]{box-shadow:inset .3rem 0 0 var(--zolty);padding-left:.8rem}
+#mob .btn{margin-top:1.4rem;justify-content:center}}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 4.4rem);display:flex;align-items:flex-end;color:#fff;background:#1b2a1d}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78) 72%,rgba(0,0,0,.9))}
+.hero .w{position:relative;z-index:1;padding:3rem 0 3.4rem}
+.hero h1{max-width:13ch;margin-bottom:1.2rem}
+.hero p{font-size:1.2rem;max-width:34rem;margin-bottom:1.8rem}
+.hero .krag{display:inline-block;width:.9em;height:.9em;border-radius:50%;background:var(--zolty);vertical-align:-.05em;margin-right:.5rem}
+@media(min-width:1024px){.hero{min-height:min(calc(100svh - 4.4rem),56rem)}}
+/* podstrony */
+.pas{position:relative;color:#fff;background:#111;min-height:19rem;display:flex;align-items:flex-end}
+.pas>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pas:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.86),rgba(0,0,0,.55) 60%,rgba(0,0,0,.35))}
+.pas .w{position:relative;z-index:1;padding:3.2rem 0 2.4rem}
+.pas h1{font-size:clamp(2.2rem,4.6vw,3.8rem);margin:0 0 .6rem}
+.pas p{margin:0;font-size:1.12rem;max-width:40rem}
+/* sekcje */
+section{padding:clamp(3.4rem,7vw,6.5rem) 0}
+.sz{background:var(--szary)}
+.ciem{background:var(--czarny);color:#EDEDED}.ciem .opis,.ciem p{color:#C9CBCF}
+.zolta{background:var(--zolty);color:#000}
+.opis{color:var(--opis);font-size:1.1rem}
+.dwa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.dwa figure{margin:0}
+.dwa figure img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:.25rem}
+figcaption{font-size:.88rem;color:var(--opis);margin-top:.6rem}
+@media(max-width:900px){.dwa{grid-template-columns:1fr}}
+.etapy{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:0 3rem;margin-top:2.6rem;border-top:2px solid #000}
+.etap{padding:1.8rem 0 .5rem}
+.znak{display:block;width:2.6rem;height:2.6rem;margin-bottom:1.1rem}
+.etap h3{margin-bottom:.6rem}.etap p{color:var(--opis);margin:0}
+.lista{list-style:none;padding:0;margin:1.6rem 0 0;border-top:1px solid var(--linia)}
+.lista li{padding:1.1rem 0 1.1rem 2.2rem;border-bottom:1px solid var(--linia);position:relative}
+.lista li:before{content:"";position:absolute;left:0;top:1.45rem;width:1rem;height:1rem;border-radius:50%;background:var(--zolty);box-shadow:0 .55rem 0 -.32rem #000}
+.ciem .lista,.ciem .lista li{border-color:#2C2C2C}
+.lista b{display:block;font-family:"Saira",sans-serif;font-size:1.15rem}
+.ciem .lista b{color:#fff}
+/* mapa wsparcia */
+.mapa{position:relative;max-width:42rem}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%}
+.pin circle{fill:var(--zolty)}.pin ellipse{fill:#000;opacity:.9}
+.pin text{fill:#fff;font:700 24px "Saira",sans-serif}
+.partner{display:flex;gap:1rem;align-items:center;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid #2C2C2C}
+.partner .wyl{font:700 1.3rem/1.2 "Saira",sans-serif;color:#fff;text-decoration:none;border-bottom:3px solid var(--zolty)}
+.partner small{display:block;color:#A9ACB1}
+.oczekuje{color:#A9ACB1;font-size:.95rem;margin-top:1.2rem}
+/* linia czasu kalendarza */
+.czas{list-style:none;margin:2rem 0 0;padding:0;border-left:3px solid #000}
+.czas li{position:relative;padding:0 0 2.2rem 2.2rem}
+.czas li:before{content:"";position:absolute;left:-.82rem;top:.15rem;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--zolty);border:3px solid #000}
+.czas b{display:block;font:700 1.05rem/1.3 "Saira",sans-serif;color:var(--opis)}
+.czas h3{margin:.2rem 0 .4rem}
+.czas p{color:var(--opis);margin:0;max-width:46rem}
+.uwaga{background:#fff;border-left:.35rem solid var(--zolty);padding:1.2rem 1.4rem;margin-top:1rem}
+.sz .uwaga{background:#fff}
+/* formularz */
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 1.4rem}
+form .pel{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:.4rem;font:600 .95rem/1.3 "Inter",sans-serif}
+input,select,textarea{font:400 1rem/1.4 "Inter",sans-serif;padding:.85rem .9rem;border:1px solid #B9BEC6;border-radius:.25rem;background:#fff;color:var(--tekst);width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--zolty);outline-offset:0;border-color:#000}
+[aria-invalid="true"]{border-color:#B3261E;outline-color:#B3261E}
+.zgoda{flex-direction:row;align-items:flex-start;gap:.7rem;font-weight:400;font-size:.9rem;color:var(--opis)}
+.zgoda input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.info{display:none;grid-column:1/-1;background:#000;color:#fff;padding:1rem 1.2rem;border-left:.35rem solid var(--zolty)}
+.info.on{display:block}
+@media(max-width:700px){form{grid-template-columns:1fr}}
+.kontakt a{font:700 clamp(1.3rem,3vw,2rem)/1.2 "Saira",sans-serif;text-decoration:none;border-bottom:3px solid var(--zolty)}
+.tekst{max-width:48rem}.tekst h2{font-size:1.5rem;margin-top:2rem}
+/* pas CTA */
+.cta .w{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}
+.cta h2{margin:0}
+/* stopka */
+footer.st{background:var(--szary);padding:3.4rem 0 1.6rem;font-size:.95rem;color:var(--opis)}
+.st .kol{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.st h3{font-size:1.05rem;color:var(--tekst);margin-bottom:.8rem}
+.st ul{list-style:none;margin:0;padding:0}.st li{margin:.35rem 0}
+.st a{text-decoration:none}.st a:hover{text-decoration:underline}
+.st .marka{font-size:1.3rem;color:var(--tekst);margin-bottom:.8rem}
+.st .dol{display:flex;flex-wrap:wrap;gap:.8rem 1.6rem;align-items:center;justify-content:space-between;border-top:1px solid var(--linia);margin-top:2.4rem;padding-top:1.4rem}
+.st .dol span,.st .dol button{font-size:1em;line-height:1.6}
+.st button{background:none;border:0;color:inherit;cursor:pointer;padding:0;font:inherit}
+footer.st .wylinka-badge{text-decoration:none}
+@media(max-width:800px){.st .kol{grid-template-columns:1fr 1fr}.st .kol>div:first-child{grid-column:1/-1}}
+/* cookies */
+.cookies{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;background:#000;color:#fff;padding:1rem 1.2rem;border-radius:.3rem;display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center;max-width:46rem;font-size:.92rem}
+.cookies[hidden]{display:none}
+.cookies p{margin:0;flex:1 1 18rem}
+.cookies button{font:700 .95rem/1 "Saira",sans-serif;padding:.75rem 1.1rem;border-radius:.25rem;border:2px solid var(--zolty);cursor:pointer}
+.cookies .t{background:var(--zolty);color:#000}.cookies .n{background:transparent;color:#fff}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:1em;line-height:inherit;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:1.15em;height:1.15em;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"Bestiaklasa","url":"https://bestiaklasa.pl/","logo":"https://bestiaklasa.pl/favicon-192.png","email":"kontakt@bestiaklasa.pl","sport":"Piłka nożna"}</script>
+</head><body><header class="top"><div class="w"><a class="marka" href="./"><img src="img/logo-96.webp" width="96" height="96" alt="">Bestiaklasa</a>
+<nav class="menu" aria-label="Menu główne"><a href="o-turnieju.html">O turnieju</a><a href="kalendarz.html">Kalendarz</a><a href="regulamin.html">Regulamin</a><a href="sponsorzy.html" aria-current="page">Sponsorzy</a><a href="kontakt.html">Kontakt</a></nav><a class="btn" href="zglos-druzyne.html">Zgłoś drużynę</a>
+<button class="burg" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span></button></div></header>
+<div id="mob"><nav aria-label="Menu mobilne"><a href="o-turnieju.html">O turnieju</a><a href="kalendarz.html">Kalendarz</a><a href="regulamin.html">Regulamin</a><a href="sponsorzy.html" aria-current="page">Sponsorzy</a><a href="kontakt.html">Kontakt</a><a class="btn" href="zglos-druzyne.html">Zgłoś drużynę</a></nav></div>
+<main><div class="pas"><img src="img/stadion-1024.webp" srcset="img/stadion-640.webp 640w, img/stadion-1024.webp 1024w, img/stadion-1600.webp 1600w" sizes="100vw" width="1024" height="768" alt="Boisko piłkarskie" fetchpriority="high"><div class="w"><h1>Dla sponsorów</h1><p>Wesprzyjcie lokalną piłkę i bądźcie widoczni tam, gdzie grają wasi sąsiedzi.</p></div></div>
+<section class="ciem"><div class="w dwa"><div><h2>Mapa wsparcia</h2><span class="cien"></span><p>Każda firma, która wspiera turniej, pojawia się na mapie Polski w swojej miejscowości. Dzięki temu kibice widzą, które firmy z ich okolicy stoją za drużynami z B-klasy.</p>
+<div class="partner"><div><a class="wyl" href="https://wylinka.pl/?utm_source=bestiaklasa.pl&amp;utm_medium=sponsorzy" rel="noopener">Wylinka</a><small>Partner technologiczny: strona internetowa turnieju, Białystok</small></div></div><p class="oczekuje">Kolejni sponsorzy pojawią się na mapie po podpisaniu współpracy.</p></div><div class="mapa" style="aspect-ratio:600/558"><img src="img/polska.svg" width="600" height="558" alt="">
+<svg viewBox="0 0 600 558" role="img" aria-label="Mapa Polski z firmami, które wspierają turniej"><g class="pin"><ellipse cx="533.6" cy="182" rx="15" ry="3.2"/><circle cx="533.6" cy="167.5" r="9"/><text x="560" y="140" text-anchor="end">Wylinka, Białystok</text></g></svg></div></div></section>
+<section><div class="w dwa" style="align-items:start"><div><h2>Co dostaje sponsor</h2><span class="cien"></span><p class="opis">Pakiety dopasowujemy do firmy: od lokalnego warsztatu po dużą markę. Napiszcie, a przygotujemy propozycję.</p><a class="btn" href="kontakt.html">Zapytaj o pakiet</a></div>
+<ul class="lista"><li><b>Logo z linkiem na stronie</b>W sekcji sponsorów i na mapie wsparcia, w swojej miejscowości.</li><li><b>Materiały wideo</b>Obecność w skrótach i odcinkach na naszym kanale YouTube.</li><li><b>Mecze, których jesteśmy gospodarzem</b>Ekspozycja na finale i spotkaniach organizowanych przez nas.</li></ul></div></section>
+</main>
+<footer class="st"><div class="w"><div class="kol">
+<div><a class="marka" href="./"><img src="img/logo-96.webp" width="96" height="96" alt="" loading="lazy">Bestiaklasa</a><p>Turniej zwycięzców grup B-klasy z całej Polski. Mecze blisko domu, finał na stadionie.</p></div>
+<div><h3>Turniej</h3><ul><li><a href="o-turnieju.html">O turnieju</a></li><li><a href="kalendarz.html">Kalendarz</a></li><li><a href="regulamin.html">Regulamin</a></li><li><a href="zglos-druzyne.html">Zgłoś drużynę</a></li></ul></div>
+<div><h3>Kontakt</h3><ul><li><a href="mailto:kontakt@bestiaklasa.pl">kontakt@bestiaklasa.pl</a></li><li><a href="sponsorzy.html">Dla sponsorów</a></li><li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li><li><button type="button" data-cookies>Ustawienia cookies</button></li></ul></div>
+</div><div class="dol"><span>&copy; 2026 Bestiaklasa</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=bestiaklasa.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div></div></footer>
+<div class="cookies" id="cookies" role="dialog" aria-label="Zgoda na cookies" hidden><p>Używamy tylko niezbędnych plików cookies. Zgoda na pozostałe (np. filmy z YouTube) jest dobrowolna. <a href="polityka-prywatnosci.html">Więcej</a></p><button class="t" type="button" data-zgoda="tak">Akceptuję</button><button class="n" type="button" data-zgoda="nie">Tylko niezbędne</button></div>
+<script>try{if(!localStorage.getItem('bk-zgoda'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}</script>
+<script src="app.js" defer></script>
+</body></html>
